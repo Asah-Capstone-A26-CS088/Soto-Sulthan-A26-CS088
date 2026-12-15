@@ -1,0 +1,20 @@
+{
+  "bulan": "Oktober 2026",
+  "pendapatan": 5890000.0,
+  "hpp": 3857400.0,
+  "laba_kotor": 2032600.0,
+  "biaya_operasional": 963500.0,
+  "laba_bersih": 1069100.0,
+  "perubahan_pendapatan_persen": -48.9,
+  "perubahan_laba_bersih_persen": -49.0,
+  "biaya_terbesar": [
+    {
+      "kategori": "Kantong Plastik",
+      "nominal": 356000.0
+    },
+    {
+      "kategori": "Gaji Karyawan",
+      "nominal": 300000.0
+    }
+  ]
+}
