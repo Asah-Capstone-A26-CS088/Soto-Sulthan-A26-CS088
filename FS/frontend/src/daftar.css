@@ -1,0 +1,14 @@
+.stok-rendah { color: var(--merah); background: #fbede6; }
+.tabel-stok th, .tabel-stok td { padding-inline: 5px; font-size: .82rem; }
+.riwayat-ai { padding-block: 6px; }
+.riwayat-ai summary { min-height: 44px; padding-block: 9px; color: var(--hijau); }
+.riwayat-ai summary span { display: block; margin-left: 17px; color: var(--redup); font-size: .86rem; }
+.riwayat-ai p { padding-block: 8px 12px; }
+.panduan h2 { display: flex; align-items: center; gap: 9px; }
+.panduan h2 span { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; color: var(--hijau); background: #e7eee3; }
+.panduan ol { list-style: decimal; padding-left: 24px; margin-block: 12px; }
+.panduan li + li { margin-top: 6px; }
+
+@media (min-width: 680px) {
+  .tabel-stok th, .tabel-stok td { padding-inline: 10px; font-size: .9rem; }
+}

@@ -1,0 +1,587 @@
+.dashboard .judul-halaman {
+  align-items: center;
+  flex-direction: row;
+}
+:where(.dashboard) .jump {
+  border-color: #b9cbbc;
+  color: #215441;
+  background: #fffdf8;
+  padding: 9px 17px;
+}
+:where(.dashboard) .jump svg {
+  color: #ad5e1d;
+}
+
+:where(.dashboard) .period,
+:where(.dashboard) .metric h3,
+:where(.dashboard) .row,
+:where(.dashboard) .keys,
+:where(.dashboard) .keys span,
+:where(.dashboard) .cost,
+:where(.dashboard) .detail a,
+:where(.dashboard) .pages div,
+:where(.dashboard) .tabs {
+  display: flex;
+  align-items: center;
+}
+:where(.dashboard) .period {
+  font-size: 14px;
+  font-weight: 650;
+  gap: 8px;
+  color: #385844;
+  margin-bottom: 12px;
+}
+:where(.dashboard) .metrics,
+:where(.dashboard) .boards {
+  display: grid;
+  gap: 16px;
+}
+:where(.dashboard) .metrics {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.dashboard .metric {
+  padding: 18px 19px 17px;
+  color: #21372c;
+}
+:where(.dashboard) .metric h3 {
+  font-size: 14px;
+  gap: 9px;
+  font-weight: 650;
+}
+:where(.dashboard) .metric h3 i,
+:where(.dashboard) .pages button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: #e6efe3;
+  color: #215441;
+}
+:where(.dashboard) .raw h3 i {
+  background: #f8ead7;
+  color: #94551c;
+}
+:where(.dashboard) .ops h3 i {
+  background: #f9e5d8;
+  color: #a54a23;
+}
+:where(.dashboard) .metric strong {
+  display: block;
+  font-size: clamp(20px, 1.91vw, 30px);
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+  margin: 10px 0 3px;
+}
+:where(.dashboard) .metric p {
+  font-size: 13px;
+  color: #596356;
+}
+.dashboard .profit {
+  background: #e6efe2;
+  color: #1d513e;
+  border-color: #cdddc9;
+}
+:where(.dashboard) .profit h3 i {
+  background: #cde2ce;
+}
+.dashboard .loss {
+  background: #fbebe5;
+  border-color: #efcfc4;
+  color: #923927;
+}
+:where(.dashboard) .loss h3 i {
+  background: #f5d6cb;
+  color: #923927;
+}
+.dashboard .flat {
+  background: #f7eddd;
+}
+:where(.dashboard) .metric:last-child p {
+  color: inherit;
+  font-weight: 600;
+}
+:where(.dashboard) .boards {
+  grid-template-columns: minmax(0, 1.7fr) minmax(340px, 1fr);
+  margin: 19px 0;
+  gap: 19px;
+}
+.dashboard .boards .panel,
+.dashboard .detail {
+  padding: 21px 23px;
+}
+:where(.dashboard) .row {
+  justify-content: space-between;
+  gap: 10px;
+}
+.dashboard .boards h2,
+.dashboard .detail h2 {
+  font-size: 19px;
+  letter-spacing: -0.5px;
+}
+:where(.dashboard) .tabs {
+  background: #f5f1e8;
+  border: 1px solid var(--garis);
+  border-radius: 9px;
+  gap: 3px;
+  padding: 3px;
+}
+:where(.dashboard) .tabs button {
+  font-size: 12.5px;
+  color: var(--redup);
+  font-weight: 600;
+  min-width: 54px;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+:where(.dashboard) .tabs [aria-pressed='true'] {
+  background: #fffdf8;
+  color: #22543e;
+  box-shadow: 0 1px 4px #65470d25;
+}
+:where(.dashboard) .trend {
+  display: flex;
+  flex-direction: column;
+}
+:where(.dashboard) .keys {
+  gap: 20px;
+  font-size: 13px;
+  color: #475249;
+  margin: 9px 0 14px;
+}
+:where(.dashboard) .keys span {
+  gap: 8px;
+}
+:where(.dashboard) .keys i,
+:where(.dashboard) .cost i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #29654f;
+}
+:where(.dashboard) .plot {
+  margin-left: -5px;
+  flex: 1;
+  min-height: 200px;
+  position: relative;
+}
+:where(.dashboard) .plot .recharts-responsive-container {
+  position: absolute;
+  inset: 0;
+}
+:where(.dashboard) .hint {
+  border: 1px solid var(--garis);
+  background: #fffdf8;
+  border-radius: 10px;
+  font-size: 13px;
+  padding: 12px;
+  box-shadow: 0 4px 20px #17372e14;
+}
+:where(.dashboard) .donut {
+  margin: 17px auto 15px;
+  width: 151px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(#29654f var(--share), #eda557 0);
+}
+:where(.dashboard) .donut > div {
+  border-radius: 50%;
+  background: #fffdf8;
+  width: 76%;
+  height: 76%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+:where(.dashboard) .donut small {
+  font-size: 12px;
+  color: var(--redup);
+}
+:where(.dashboard) .donut b {
+  color: #20392c;
+  font-size: 15px;
+  letter-spacing: -0.4px;
+}
+:where(.dashboard) .cost {
+  gap: 8px;
+  font-size: 14px;
+  padding: 8px 0;
+}
+:where(.dashboard) .cost:last-child {
+  border-top: 1px solid var(--garis);
+  padding-bottom: 0;
+}
+:where(.dashboard) .cost:last-child i {
+  background: #eda557;
+}
+:where(.dashboard) .cost b {
+  margin-left: auto;
+  font-weight: 650;
+}
+:where(.dashboard) .cost span {
+  text-align: right;
+  min-width: 52px;
+  font-size: 13px;
+  color: var(--redup);
+}
+:where(.dashboard) .detail a {
+  gap: 7px;
+  font-weight: 650;
+  font-size: 14px;
+  color: var(--hijau);
+}
+:where(.dashboard) .tablewrap {
+  overflow: auto;
+  margin: 18px -4px 0;
+}
+:where(.dashboard) .detail table {
+  width: 100%;
+  font-size: 14px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+:where(.dashboard) .detail td,
+:where(.dashboard) .detail th {
+  text-align: right;
+  padding: 12px;
+  border-bottom: 1px solid var(--garis);
+}
+:where(.dashboard) .detail th {
+  background: #f4f2e9;
+  font-size: 13px;
+  color: #445143;
+  font-weight: 650;
+}
+:where(.dashboard) .detail td:first-child,
+:where(.dashboard) .detail th:first-child {
+  text-align: left;
+}
+:where(.dashboard) .detail td:last-child {
+  color: var(--hijau);
+  font-weight: 700;
+}
+:where(.dashboard) .detail td.red {
+  color: var(--merah);
+}
+:where(.dashboard) .pages {
+  margin-top: 15px;
+  font-size: 13px;
+  color: var(--redup);
+}
+:where(.dashboard) .pages div {
+  gap: 7px;
+}
+:where(.dashboard) .pages button {
+  background: none;
+  border: 1px solid var(--garis);
+}
+:where(.dashboard) .pages button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+@media (max-width: 1160px) {
+  :where(.dashboard) .metrics {
+    gap: 10px;
+  }
+  .dashboard .metric {
+    padding: 14px;
+  }
+  :where(.dashboard) .metric h3 {
+    gap: 6px;
+    font-size: 13px;
+  }
+  :where(.dashboard) .metric h3 i {
+    width: 26px;
+    height: 26px;
+  }
+  .dashboard .boards .panel,
+  .dashboard .detail {
+    padding: 17px;
+  }
+  :where(.dashboard) .boards {
+    grid-template-columns: minmax(0, 1fr) 318px;
+    gap: 14px;
+  }
+  :where(.dashboard) .cost {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .dashboard .boards h2 {
+    font-size: 17px;
+  }
+  :where(.dashboard) .metric p {
+    font-size: 12px;
+  }
+  :where(.dashboard) .tabs button {
+    padding: 5px 6px;
+    min-width: 40px;
+  }
+}
+@media (max-width: 765px), (min-width: 900px) and (max-width: 1020px) {
+  :where(.dashboard) .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  :where(.dashboard) .boards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dashboard .judul-halaman {
+    flex-wrap: wrap;
+  }
+  :where(.dashboard) .metric strong {
+    font-size: 22px;
+  }
+  :where(.dashboard) .cost {
+    font-size: 14px;
+  }
+  .dashboard .metric {
+    padding: 16px;
+  }
+}
+@media (max-width: 540px) {
+  .dashboard .judul-halaman {
+    position: relative;
+    gap: 6px;
+  }
+  .dashboard .judul-halaman h1 {
+    font-size: clamp(20px, 5.85vw, 26px);
+  }
+  .dashboard:not(.halaman-ai) .judul-halaman .label-contoh {
+    display: none;
+  }
+  .kerangka:has(.dashboard:not(.halaman-ai) .label-contoh) .header-hp:after {
+    content: 'Data contoh';
+    margin-left: auto;
+    color: #f2c38b;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  :where(.dashboard) .jump {
+    min-height: 36px;
+    font-size: 12px;
+    gap: 5px;
+    padding: 8px 10px;
+  }
+  :where(.dashboard) .jump svg {
+    width: 15px;
+  }
+  .dashboard .metric {
+    padding: 13px 11px;
+    border-radius: 13px;
+  }
+  :where(.dashboard) .metric h3 {
+    font-size: 12px;
+    gap: 6px;
+  }
+  :where(.dashboard) .metric h3 i {
+    height: 23px;
+    width: 23px;
+    border-radius: 6px;
+  }
+  :where(.dashboard) .metric h3 svg {
+    width: 15px;
+  }
+  :where(.dashboard) .metric strong {
+    font-size: clamp(16px, 4.65vw, 22px);
+    margin: 8px 0 3px;
+  }
+  :where(.dashboard) .metric p {
+    font-size: 11.5px;
+  }
+  :where(.dashboard) .period {
+    font-size: 13px;
+  }
+  :where(.dashboard) .boards {
+    margin: 14px 0;
+  }
+  .dashboard .boards .panel,
+  .dashboard .detail {
+    padding: 15px;
+  }
+  :where(.dashboard) .keys {
+    font-size: 12px;
+    margin: 10px 0 12px;
+  }
+  :where(.dashboard) .plot {
+    min-height: 182px;
+    margin-left: -10px;
+  }
+  .dashboard .boards h2,
+  .dashboard .detail h2 {
+    font-size: 16px;
+    gap: 5px;
+  }
+  .dashboard .boards h2 svg {
+    width: 17px;
+  }
+  :where(.dashboard) .tabs button {
+    font-size: 11px;
+    padding: 5px;
+  }
+  :where(.dashboard) .detail a {
+    font-size: 12px;
+  }
+  :where(.dashboard) .tabs {
+    gap: 0;
+  }
+  :where(.dashboard) .donut {
+    width: 147px;
+  }
+  :where(.dashboard) .detail table {
+    font-size: 13px;
+  }
+  :where(.dashboard) .detail td,
+  :where(.dashboard) .detail th {
+    padding: 10px;
+  }
+  :where(.dashboard) .detail td:first-child,
+  :where(.dashboard) .detail th:first-child {
+    position: sticky;
+    left: 0;
+  }
+  :where(.dashboard) .detail td:first-child {
+    background: var(--kertas);
+  }
+  :where(.dashboard) .cost {
+    gap: 7px;
+    font-size: 13px;
+  }
+  .dashboard .detail h2 svg {
+    width: 17px;
+  }
+}
+@media (max-width: 370px) {
+  .dashboard .metric {
+    padding: 11px 8px;
+  }
+  :where(.dashboard) .metric h3 {
+    font-size: 11px;
+    gap: 4px;
+  }
+  :where(.dashboard) .metric p {
+    font-size: 11px;
+  }
+  :where(.dashboard) .metric h3 i {
+    width: 20px;
+    height: 21px;
+  }
+  .dashboard .boards .panel,
+  .dashboard .detail {
+    padding: 12px;
+  }
+  .dashboard .trend h2 svg {
+    display: none;
+  }
+  .dashboard .boards h2 {
+    font-size: 15px;
+  }
+  :where(.dashboard) .cost {
+    gap: 4px;
+    font-size: 12px;
+  }
+  :where(.dashboard) .cost span {
+    min-width: 46px;
+    font-size: 12px;
+  }
+  :where(.dashboard) .jump {
+    padding: 6px;
+    font-size: 11px;
+  }
+  .dashboard .judul-halaman h1 {
+    font-size: 19px;
+  }
+  :where(.dashboard) .metrics {
+    gap: 7px;
+  }
+}
+:where(.dashboard) .mini {
+  display: none;
+}
+.dashboard .judul-halaman {
+  justify-content: space-between;
+}
+@media (max-width: 760px) {
+  :where(.dashboard) .tablewrap {
+    display: none;
+  }
+  :where(.dashboard) .mini {
+    display: block;
+    margin-top: 12px;
+  }
+  :where(.dashboard) .mini details {
+    border-bottom: 1px solid var(--garis);
+    font-size: 13px;
+  }
+  :where(.dashboard) .mini summary {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    padding: 14px 0;
+  }
+  :where(.dashboard) .mini strong {
+    margin-left: auto;
+    color: var(--hijau);
+    font-weight: 650;
+  }
+  :where(.dashboard) .mini svg {
+    color: var(--redup);
+  }
+  :where(.dashboard) .mini details[open] svg {
+    transform: rotate(90deg);
+  }
+  :where(.dashboard) .mini .red {
+    color: var(--merah);
+  }
+  :where(.dashboard) .mini details div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 7px;
+    color: var(--redup);
+  }
+  :where(.dashboard) .mini details div:last-child {
+    padding-bottom: 13px;
+  }
+  :where(.dashboard) .mini summary::-webkit-details-marker {
+    display: none;
+  }
+}
+@media (max-width: 360px) {
+  :where(.dashboard) .mini details {
+    font-size: 12px;
+  }
+}
+:where(.dashboard) .metric strong,
+:where(.dashboard) .cost b,
+:where(.dashboard) .donut b {
+  overflow-wrap: anywhere;
+}
+:where(.dashboard) .donut b {
+  text-align: center;
+}
+:where(.dashboard) .metric strong,
+:where(.dashboard) .detail td,
+:where(.dashboard) .cost b {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 640px) {
+  .dashboard.halaman-ai .judul-halaman {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+@media (max-width: 375px) {
+  :where(.dashboard) .metric strong {
+    font-size: clamp(14px, 4.5vw, 17px);
+  }
+  :where(.dashboard) .metric h3 {
+    line-height: 1.2;
+  }
+}

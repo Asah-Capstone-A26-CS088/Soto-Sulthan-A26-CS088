@@ -1,0 +1,47 @@
+.susun-laporan { display: grid; gap: 16px; }
+.periode-terbaru { display: flex; align-items: center; gap: 7px; margin-bottom: 10px; color: var(--hijau); font-size: .88rem; font-weight: 700; }
+.kartu-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+.kartu-angka { min-width: 0; padding: 13px 12px; border: 1px solid var(--garis); border-radius: 12px; background: var(--kertas); }
+.kartu-angka dt { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; color: #34463b; font-size: .8rem; font-weight: 700; }
+.kartu-angka dt svg { flex: none; color: var(--hijau); }
+.kartu-angka dd { margin-top: 7px; color: #24362a; font-size: clamp(1.08rem, 3.1vw, 1.85rem); line-height: 1.15; font-weight: 760; letter-spacing: -.035em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.kartu-angka p { margin-top: 5px; color: var(--redup); font-size: .74rem; }
+.kartu-angka:last-child { grid-column: 1 / -1; }
+.kartu-biaya dt svg { color: var(--jingga); }
+.kartu-laba { border-color: #cbdccd; background: #e8f1e4; }
+.kartu-laba dd { color: #22503b; }
+.kartu-rugi { border-color: #edcfca; background: #fae9e4; }
+.kartu-rugi dd, .kartu-rugi dt svg, .teks-rugi { color: var(--merah); }
+.grafik-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.legenda { display: flex; gap: 7px 15px; flex-wrap: wrap; margin: 8px 0 5px; color: var(--redup); font-size: .76rem; }
+.legenda span { display: flex; align-items: center; gap: 6px; }
+.legenda i { width: 9px; height: 9px; border-radius: 2px; }
+.tanda-omzet, .tanda-laba { background: #2c674f; }
+.tanda-biaya { background: #cf773c; }
+.teks-redup { color: var(--redup); }
+.tabel-panel h2 { margin-bottom: 10px; }
+.petunjuk-tabel { margin: -4px 0 9px; color: var(--redup); font-size: .79rem; }
+@media (min-width: 1100px) { .petunjuk-tabel { display: none; } }
+.tabel-gulir { max-width: 100%; overflow-x: auto; }
+.tabel { width: 100%; border-collapse: collapse; font-size: .88rem; text-align: left; font-variant-numeric: tabular-nums; }
+.tabel th, .tabel td { padding: 11px 10px; border-bottom: 1px solid var(--garis); white-space: nowrap; }
+.tabel thead { background: #f2eee3; color: #435244; }
+.tabel tbody tr:last-child > * { border-bottom: 0; }
+.tabel [scope="row"] { font-weight: 650; }
+.tabel-ringkasan tr > :not(:first-child) { text-align: right; }
+.data-sumber { margin-top: 12px; }
+.data-sumber summary { min-height: 44px; padding-block: 10px; color: var(--hijau); font-weight: 650; }
+
+@media (min-width: 520px) {
+  .kartu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .kartu-angka:last-child { grid-column: auto; }
+  .kartu-angka { padding: 17px; }
+}
+@media (min-width: 750px) and (max-width: 899px), (min-width: 1120px) {
+  .grafik-grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+}
+@media (min-width: 900px) {
+  .susun-laporan { gap: 19px; }
+  .kartu-angka dt { font-size: .89rem; }
+  .kartu-angka p { font-size: .82rem; }
+}
