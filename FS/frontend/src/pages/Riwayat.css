@@ -1,0 +1,457 @@
+.history .jump svg {
+  color: #215441;
+}
+:where(.history) .totals {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 19px;
+}
+:where(.history) .totals .panel {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 19px 23px;
+}
+.history i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 41px;
+  height: 41px;
+  background: #e6efe3;
+  border-radius: 12px;
+  color: #215441;
+}
+:where(.history) .totals .out i,
+:where(.history) .jenis-bahan i,
+:where(.history) .jenis-bahan .tag {
+  color: #8f501e;
+  background: #faead5;
+}
+:where(.history) .totals h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+:where(.history) .totals strong {
+  font-size: clamp(21px, 1.86vw, 29px);
+  letter-spacing: -0.035em;
+  font-weight: 750;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+:where(.history) .totals .profit {
+  background: #e6efe2;
+  border-color: #cdddc9;
+  color: #1d513e;
+}
+:where(.history) .profit i {
+  background: #cee3cd;
+}
+:where(.history) .totals .loss {
+  background: #fbebe5;
+  border-color: #efcfc4;
+  color: #923927;
+}
+:where(.history) .loss i {
+  background: #f6d6c9;
+  color: #923927;
+}
+.history .list {
+  padding: 22px 24px;
+}
+:where(.history) .tools,
+:where(.history) .tools label,
+:where(.history) .entry .title,
+:where(.history) .extra,
+:where(.history) .tools h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.history .tools h2 {
+  font-size: 19px;
+  letter-spacing: -0.4px;
+  margin-right: auto;
+}
+:where(.history) .tools h2 span {
+  border-radius: 7px;
+  background: #e9efdf;
+  color: #28573f;
+  font-weight: 650;
+  padding: 2px 8px;
+  font-size: 13px;
+}
+:where(.history) .tools label {
+  border: 1px solid #c6cebf;
+  border-radius: 8px;
+  background: #fffefa;
+  position: relative;
+  gap: 0;
+  color: #4e5f50;
+  font-size: 14px;
+  min-width: 0;
+}
+:where(.history) .tools label:focus-within {
+  outline: 2px solid #bc753c;
+}
+:where(.history) .tools svg {
+  position: absolute;
+  right: 11px;
+  pointer-events: none;
+}
+:where(.history) .tools .find svg {
+  left: 12px;
+}
+:where(.history) .tools input,
+:where(.history) .tools select {
+  min-width: 0;
+  appearance: none;
+  width: 100%;
+  padding: 9px 34px 9px 13px;
+  height: 42px;
+  background: transparent;
+  border-radius: 8px;
+  color: #273b30;
+  cursor: pointer;
+  outline: 0;
+}
+:where(.history) .tools input {
+  cursor: text;
+  padding: 9px 11px 9px 37px;
+  width: 248px;
+}
+:where(.history) .tools input::placeholder {
+  color: #687164;
+}
+:where(.history) .heading,
+:where(.history) .entry summary {
+  display: grid;
+  grid-template-columns: 1.1fr 2.4fr 1.24fr 1.25fr 17px;
+  gap: 15px;
+  align-items: center;
+  padding: 13px 16px;
+}
+:where(.history) .heading {
+  background: #f4f2e9;
+  font-size: 13px;
+  font-weight: 650;
+  color: #485448;
+  margin-top: 19px;
+  padding-block: 11px;
+  border-radius: 8px;
+}
+:where(.history) .heading span:last-child {
+  text-align: right;
+}
+:where(.history) .entry {
+  font-size: 14px;
+  border-bottom: 1px solid var(--garis);
+}
+:where(.history) .entry summary {
+  list-style: none;
+  line-height: 1.5;
+}
+:where(.history) .entry summary::-webkit-details-marker {
+  display: none;
+}
+:where(.history) .entry summary:hover,
+:where(.history) .entry[open] {
+  background: #faf8f1;
+}
+:where(.history) .entry time,
+:where(.history) .entry small,
+:where(.history) .extra,
+:where(.history) .chev {
+  color: #606657;
+}
+:where(.history) .entry small {
+  display: block;
+  font-size: 13px;
+}
+:where(.history) .entry i {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+}
+:where(.history) .entry b {
+  font-size: 15px;
+  font-weight: 650;
+}
+:where(.history) .entry strong {
+  font-size: 15px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #a44226;
+  white-space: nowrap;
+}
+:where(.history) .jenis-penjualan strong {
+  color: #206442;
+}
+:where(.history) .tag {
+  background: #e6efe3;
+  color: #215441;
+  border-radius: 6px;
+  justify-self: start;
+  font-weight: 650;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+:where(.history) .jenis-biaya i,
+:where(.history) .jenis-biaya .tag {
+  background: #f8e6db;
+  color: #963e24;
+}
+:where(.history) .extra {
+  font-size: 13px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 16px 15px;
+}
+:where(.history) .entry[open] .chev {
+  rotate: 90deg;
+}
+@media (max-width: 1110px) {
+  :where(.history) .totals .panel {
+    padding: 16px;
+    gap: 10px;
+  }
+  .history .list {
+    padding: 16px;
+  }
+  :where(.history) .tools {
+    flex-wrap: wrap;
+  }
+  :where(.history) .tools input {
+    width: 100%;
+  }
+  :where(.history) .find {
+    flex: 1;
+  }
+  :where(.history) .heading,
+  :where(.history) .entry summary {
+    padding-inline: 8px;
+    gap: 8px;
+  }
+  :where(.history) .entry summary {
+    font-size: 13px;
+  }
+  :where(.history) .entry b,
+  :where(.history) .entry strong {
+    font-size: 14px;
+  }
+  :where(.history) .entry small {
+    font-size: 12px;
+  }
+}
+@media (max-width: 760px), (min-width: 900px) and (max-width: 999px) {
+  :where(.history) .tools h2 {
+    width: 100%;
+  }
+  :where(.history) .totals .panel {
+    padding: 14px;
+  }
+  :where(.history) .totals strong {
+    font-size: 18px;
+  }
+  :where(.history) .totals {
+    gap: 10px;
+  }
+  :where(.history) .totals i {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+  }
+  :where(.history) .totals i svg {
+    width: 17px;
+  }
+  :where(.history) .heading {
+    display: none;
+  }
+  :where(.history) .entry .tag,
+  :where(.history) .entry small {
+    display: none;
+  }
+  :where(.history) .entry summary {
+    grid-template-columns: 1fr auto 15px;
+    grid-template-rows: auto auto;
+    gap: 0 6px;
+    padding: 14px 0;
+  }
+  :where(.history) .entry time {
+    grid-row: 2;
+    grid-column: 1;
+    margin-left: 44px;
+    font-size: 12px;
+  }
+  :where(.history) .entry .title {
+    grid-row: 1;
+    grid-column: 1;
+    gap: 8px;
+  }
+  :where(.history) .entry .title i {
+    margin-bottom: -18px;
+  }
+  :where(.history) .entry strong {
+    grid-row: 1/3;
+    grid-column: 2;
+  }
+  :where(.history) .entry .chev {
+    grid-row: 1/3;
+    grid-column: 3;
+  }
+  :where(.history) .extra {
+    padding-inline: 8px;
+    display: grid;
+  }
+  :where(.history) .tools {
+    margin-bottom: 5px;
+  }
+}
+@media (max-width: 620px) {
+  :where(.history) .totals {
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 15px;
+  }
+  :where(.history) .totals .panel {
+    display: block;
+    position: relative;
+    padding: 13px;
+  }
+  :where(.history) .totals i {
+    position: absolute;
+    left: 12px;
+    top: 10px;
+    width: 23px;
+    height: 23px;
+  }
+  :where(.history) .totals h3 {
+    padding-left: 30px;
+    font-size: 12px;
+  }
+  :where(.history) .totals strong {
+    display: block;
+    margin-top: 7px;
+    font-size: clamp(15px, 4.6vw, 20px);
+  }
+  :where(.history) .totals .panel:last-child {
+    display: flex;
+    grid-column: 1/-1;
+    justify-content: space-between;
+  }
+  :where(.history) .totals .panel:last-child div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  :where(.history) .totals .panel:last-child strong {
+    margin: 0;
+  }
+  :where(.history) .totals .panel:last-child i {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .history .tools h2 {
+    font-size: 17px;
+  }
+  :where(.history) .tools .find {
+    flex-basis: 100%;
+  }
+  :where(.history) .tools label {
+    flex: 1;
+    font-size: 13px;
+  }
+  .history .entry b,
+  .history .entry strong {
+    font-size: 13px;
+  }
+  .history .judul-halaman h1 {
+    font-size: clamp(18px, 5.4vw, 23px);
+  }
+}
+@media (max-width: 370px) {
+  .history .list {
+    padding: 12px;
+  }
+  :where(.history) .entry i {
+    width: 26px;
+    height: 30px;
+  }
+  :where(.history) .entry time {
+    margin-left: 34px;
+  }
+  :where(.history) .entry .title {
+    min-width: 0;
+  }
+  .history .entry b,
+  .history .entry strong {
+    font-size: 12px;
+  }
+  :where(.history) .tools input,
+  :where(.history) .tools select {
+    font-size: 12px;
+  }
+  :where(.history) .totals h3 {
+    font-size: 11px;
+  }
+  :where(.history) .totals .panel {
+    padding: 11px 8px;
+  }
+  :where(.history) .totals i {
+    left: 9px;
+    top: 8px;
+  }
+  .history .judul-halaman h1 {
+    font-size: 18px;
+  }
+  :where(.history) .jump {
+    padding: 5px 7px;
+  }
+}
+:where(.history) .entry .title,
+:where(.history) .entry .title > span,
+:where(.history) .entry .extra > span,
+:where(.history) .totals .panel > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+:where(.history) .entry .title b {
+  display: block;
+}
+:where(.history) .entry .title b,
+:where(.history) .entry .title small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+:where(.history) .entry[open] .title b {
+  white-space: normal;
+}
+:where(.history) .entry strong {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+:where(.history) .tools input::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+@media (max-width: 760px) {
+  :where(.history) .entry summary {
+    grid-template-columns: minmax(0, 1fr) minmax(0, max-content) 15px;
+  }
+  :where(.history) .entry strong {
+    max-width: 34vw;
+  }
+}
+@media (max-width: 370px) {
+  .history .jump {
+    font-size: 11px;
+  }
+  .history .judul-halaman {
+    gap: 4px;
+  }
+  .history .judul-halaman h1 {
+    font-size: 17.5px;
+  }
+}

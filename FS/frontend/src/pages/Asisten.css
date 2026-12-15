@@ -1,0 +1,138 @@
+.asisten { container-type: inline-size; }
+.asisten h1 { font-size: clamp(1.6rem, 4vw, 2.25rem); line-height: 1.2; }
+.ruang-asisten { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.asisten .panel { padding: 0; border-radius: 16px; }
+.asisten h2 { font-size: 1.12rem; line-height: 1.28; letter-spacing: -.02em; }
+.panel-chat { display: flex; flex-direction: column; height: clamp(395px, calc(100dvh - 295px), 710px); }
+.panel-chat header, .panel-chat button, .rekap-chat a, .kontrol-periode button, .hasil-bulan span {
+  display: flex; align-items: center; gap: 7px;
+}
+.panel-chat header { padding: 12px 14px; gap: 10px; border-bottom: 1px solid var(--garis); }
+.ikon-asisten { display: grid; place-items: center; width: 38px; height: 38px; flex: none; border-radius: 12px; color: #ffbc78; background: var(--hutan); }
+.panel-chat header button {
+  justify-content: center; flex: none; margin-left: auto; width: 44px; min-height: 44px;
+  font-size: .875rem; font-weight: 650; color: var(--hijau); border-radius: 9px;
+}
+.panel-chat header button span, .rekap-chat h2 { display: none; }
+.panel-chat header button:hover, .kontrol-periode button:hover { background: #edf2e9; }
+.alur-chat {
+  flex: 1; position: relative; overflow-y: auto; padding: 16px; overflow-wrap: anywhere;
+  scroll-padding: 16px; font-size: .94rem; line-height: 1.55;
+}
+.alur-chat:focus-visible { outline-offset: -3px; }
+.pembuka-chat { margin-block: 4px; }
+.pembuka-chat h3 { font-size: 1.18rem; line-height: 1.25; color: var(--hutan); letter-spacing: -.02em; }
+.pembuka-chat p { margin-top: 9px; color: var(--redup); max-width: 53ch; }
+.pintasan-chat { display: grid; gap: 8px; margin-top: 18px; }
+.pintasan-chat button {
+  text-align: left; min-height: 46px; padding: 9px 11px; background: #fafaf3;
+  color: var(--hijau); border: 1px solid #d5ddcf; border-radius: 10px; font-size: .875rem; font-weight: 650;
+}
+.pintasan-chat button:hover { background: #e7efe3; border-color: #9bb3a0; }
+.pintasan-chat svg { flex: none; }
+.pintasan-chat svg:last-child { margin-left: auto; color: #6a826c; }
+.pasangan-chat + .pasangan-chat { margin-top: 20px; }
+.tanya-chat { width: fit-content; max-width: 88%; margin: 0 0 14px auto; padding: 10px 15px; color: #fff; background: var(--hijau); border-radius: 15px 15px 3px; }
+.jawaban-chat { width: fit-content; max-width: 100%; padding: 14px; border-radius: 3px 15px 15px; background: #f2f3eb; }
+.jawaban-chat small { display: block; color: var(--hijau); font-weight: 700; margin-bottom: 6px; }
+.saran-chat { margin-top: 12px; padding-left: 10px; border-left: 3px solid #d99854; }
+.saran-chat b { display: block; color: #87461e; font-size: .85rem; }
+.angka-chat { font-size: .88rem; font-variant-numeric: tabular-nums; }
+.angka-chat div { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 10px; padding: 10px 0; }
+.angka-chat div + div { border-top: 1px solid var(--garis); }
+.angka-chat dt { color: var(--redup); }
+.angka-chat dd { margin-left: auto; font-weight: 700; color: #23362b; }
+.jawaban-chat .angka-chat { margin-top: 12px; }
+.jawaban-chat .angka-chat div { padding: 6px 0; }
+.panel-chat footer { padding: 12px 14px; border-top: 1px solid var(--garis); }
+.panel-chat form {
+  display: flex; align-items: center; padding: 5px 5px 5px 12px; gap: 4px; background: #fff;
+  border: 1px solid #a8afa3; border-radius: 13px;
+}
+.panel-chat form:focus-within { border-color: var(--hijau); box-shadow: 0 0 0 3px #21544120; }
+.panel-chat input { flex: 1; min-width: 0; height: 42px; outline: 0; background: transparent; }
+.panel-chat input::placeholder { color: #6c746b; }
+.panel-chat form button { justify-content: center; width: 44px; height: 44px; border-radius: 10px; color: white; background: var(--hijau); }
+.panel-chat form button:hover:enabled { background: var(--hutan); }
+.panel-chat form button:disabled { cursor: default; }
+.panel-chat footer p { margin: 9px 3px 0; color: var(--redup); font-size: .78rem; line-height: 1.45; }
+.asisten .rekap-chat { padding: 10px 12px; }
+.kontrol-periode { display: flex; align-items: center; justify-content: space-between; gap: 5px; flex-wrap: wrap; }
+.kontrol-periode label { display: flex; flex: 1; position: relative; align-items: center; }
+.kontrol-periode label svg { position: absolute; left: 10px; color: var(--hijau); pointer-events: none; }
+.kontrol-periode label svg:last-child { left: auto; right: 8px; }
+.kontrol-periode select {
+  width: 100%; appearance: none; min-height: 44px; font-size: .875rem; padding: 7px 28px 7px 34px;
+  border: 1px solid #c8cfc2; background: var(--kertas); color: #283b30; border-radius: 9px; cursor: pointer;
+}
+.kontrol-periode button { gap: 3px; padding: 4px; min-height: 44px; font-size: .83rem; font-weight: 650; color: var(--hijau); }
+.kontrol-periode button[aria-expanded="true"] svg { transform: rotate(180deg); }
+.isi-rekap[data-terbuka="false"] { display: none; }
+.bulan-berjalan { font-size: .805rem; color: var(--redup); margin-top: 8px; }
+.isi-rekap .angka-chat, .rekap-kosong { margin: 14px 0; }
+.hasil-bulan { padding: 15px 17px; background: #e7efe3; color: #1c4c38; border: 1px solid #cfdcc9; border-radius: 12px; }
+.hasil-bulan.rugi { background: #fcece5; border-color: #ebccba; color: var(--merah); }
+.hasil-bulan span { font-size: .9rem; font-weight: 650; }
+.hasil-bulan strong { display: block; font-size: 1.65rem; letter-spacing: -.03em; overflow-wrap: anywhere; }
+.rekap-chat a { color: var(--hijau); min-height: 48px; font-size: .89rem; font-weight: 650; justify-content: center; margin: 5px 0; }
+.rekap-chat a:hover { text-decoration: underline; }
+.isi-rekap .tombol { width: 100%; min-height: 48px; }
+@container (max-width: 479px) {
+  .asisten .judul-halaman { margin-bottom: 16px; }
+  .panel-chat header { padding-block: 8px; }
+  .pembuka-chat { margin: 0; }
+  .pembuka-chat p { font-size: .875rem; line-height: 1.4; }
+  .pintasan-chat { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 14px; }
+  .pintasan-chat button { padding: 9px; font-size: .83rem; line-height: 1.35; min-height: 59px; }
+  .pintasan-chat svg:last-child { display: none; }
+  .panel-chat footer { padding-block: 9px; }
+  .panel-chat footer p { font-size: .73rem; margin-top: 6px; }
+}
+@container (max-width: 310px) {
+  .asisten h1 { font-size: 1.29rem; }
+  .asisten .baris-judul { gap: 7px; }
+  .asisten .label-contoh { padding-inline: 4px; font-size: .68rem; }
+  .pembuka-chat p { display: none; }
+  .pintasan-chat button { padding: 7px; gap: 5px; font-size: .8rem; }
+  .pintasan-chat svg { width: 15px; }
+  .panel-chat h2 { font-size: 1rem; }
+  .panel-chat input::placeholder { font-size: .8rem; }
+  .kontrol-periode label { min-width: 140px; }
+  .kontrol-periode select { font-size: .8rem; padding: 7px 21px 7px 27px; }
+  .kontrol-periode label svg { left: 6px; }
+  .kontrol-periode label svg:last-child { right: 4px; }
+}
+@container (min-width: 480px) {
+  .panel-chat header { padding: 16px 21px; }
+  .panel-chat header button { width: auto; padding: 0 12px; border: 1px solid #d5ddcf; }
+  .panel-chat header button span { display: inline; }
+  .alur-chat { padding: 24px; font-size: 1rem; }
+  .pembuka-chat { margin: clamp(16px, 5vh, 65px) auto; max-width: 560px; }
+  .pembuka-chat h3 { font-size: 1.45rem; }
+  .pintasan-chat { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 25px; }
+  .pintasan-chat button { min-height: 58px; padding: 12px; gap: 9px; }
+  .jawaban-chat { max-width: 94%; padding: 16px 18px; }
+  .panel-chat footer { padding: 16px 22px; }
+}
+@container (min-width: 480px) and (max-width: 709px) {
+  .pembuka-chat { margin-block: 0; }
+  .panel-chat { min-height: 545px; }
+}
+@container (min-width: 710px) {
+  .ruang-asisten { grid-template-columns: minmax(0, 65fr) minmax(286px, 35fr); gap: 22px; align-items: start; }
+  .panel-chat { grid-row: 1; grid-column: 1; height: clamp(565px, calc(100dvh - 145px), 720px); }
+  .asisten .rekap-chat { grid-column: 2; padding: clamp(16px, 2.1cqw, 25px); }
+  .rekap-chat h2 { display: flex; align-items: center; gap: 9px; margin-bottom: 19px; }
+  .rekap-chat h2 svg { color: var(--hijau); }
+  .kontrol-periode button { display: none; }
+  .isi-rekap[data-terbuka="false"] { display: block; }
+  .isi-rekap .angka-chat div { padding-block: 13px; }
+  .isi-rekap .angka-chat { font-size: .92rem; }
+  .panel-chat h2, .rekap-chat h2 { font-size: 1.2rem; }
+}
+@container (min-width: 710px) and (max-width: 845px) {
+  .panel-chat header { padding-inline: 14px; }
+  .panel-chat h2 { font-size: 1.05rem; }
+  .pembuka-chat { margin-block: 12px; }
+  .pintasan-chat svg:last-child { display: none; }
+}
