@@ -103,6 +103,4 @@ Data primer yang dianalisis baru mencakup rentang **15 hari**, sehingga belum me
 
 ## 8. Tautan Dokumentasi Terkait
 
-* **Google Sheets (Laporan & Ringkasan):** `[Tempel tautan Google Sheets di sini]`
-* **Notebook Analisis (EDA & Validasi):** `[Tempel tautan Google Colab / Jupyter Notebook di sini]`
-* **Repositori Aplikasi Utama (Full-stack & Gen AI):** `[Tempel tautan repo utama di sini]`
+* **Google Sheets (Laporan & Ringkasan):** `https://docs.google.com/spreadsheets/d/1S4hm00IjXZ0uCEFrACNvqYph9zRFWvhw/edit?gid=278061673#gid=278061673`
