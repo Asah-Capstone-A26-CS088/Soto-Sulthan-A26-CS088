@@ -1,7 +1,7 @@
 # AI Otomatisasi Kesimpulan Laba Rugi - UMKM Soto Ayam Sulthan (Tim A26-CS088)
 
 ## 1. Permasalahan yang diselesaikan
-Pemilik Warung Soto Ayam Sulthan (UMKM kuliner) mencatat laporan laba rugi harian secara manual dalam bentuk teks yang memuat penjualan, harga pokok, biaya operasional, dan laba bersih. Kesimpulan yang ada hanya per hari, sedangkan ringkasan periode dihitung manual dan rawan salah. Pada data mentah dari tim Data Science ditemukan ringkasan yang keliru, misalnya laba bersih tanggal 8 dan 14 Oktober 2026 serta total porsi 1-15 Oktober yang tertulis 702 padahal seharusnya 712. Akibatnya pemilik sulit melihat kondisi usahanya (untung atau rugi, naik atau turun, biaya terbesar) dan menentukan langkah berikutnya.
+Pemilik Warung Soto Ayam Sulthan (UMKM kuliner) mencatat laporan laba rugi harian secara manual dalam bentuk teks yang memuat penjualan, harga pokok, biaya operasional, dan laba bersih. Kesimpulan yang ada hanya per hari, sedangkan ringkasan periode dihitung manual dan rawan salah. Akibatnya pemilik sulit melihat kondisi usahanya (untung atau rugi, naik atau turun, biaya terbesar) dan menentukan langkah berikutnya.
 
 Solusi tim AI: (1) model machine learning memprediksi penjualan harian sebagai bantuan perencanaan, (2) fitur Generative AI (Gemini) menyusun kesimpulan dan rekomendasi keuangan yang mudah dipahami pemilik usaha, (3) keduanya dilayani lewat REST API (FastAPI) agar dapat dipakai oleh backend aplikasi Full-stack.
 
